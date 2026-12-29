@@ -4,6 +4,11 @@
 
 This project has two small Python scripts that show weather information using online weather APIs. `weather.py` shows the current weather in Mangaluru and does not need any API key. `weather_bonus.py` asks you to enter a city name and shows its weather using the OpenWeatherMap API.
 
+## APIs and Endpoints Used
+
+- Open-Meteo Forecast API (used in `weather.py`, no API key needed): `https://api.open-meteo.com/v1/forecast`
+- OpenWeatherMap Current Weather API (used in `weather_bonus.py`, API key required): `https://api.openweathermap.org/data/2.5/weather`
+
 ## Features
 
 - `weather.py` gets live weather for Mangaluru from Open-Meteo and prints the time, temperature, humidity and wind speed.
@@ -23,9 +28,10 @@ These are the commands I used on my laptop which has Fedora KDE Plasma. On other
 
    If it is not installed, run `sudo dnf install python3` on Fedora, or download it from [python.org](https://www.python.org/downloads/).
 
-2. Go to the project folder:
+2. Clone the repo and go inside (if you already have the folder, just run `cd weather-api`):
 
    ```bash
+   git clone https://github.com/prajwal-idk007/weather-api.git
    cd weather-api
    ```
 
